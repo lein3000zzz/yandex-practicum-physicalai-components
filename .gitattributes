@@ -1,0 +1,5 @@
+*.sh text eol=lf
+checkpoints/bc_1k/*.pt filter=lfs diff=lfs merge=lfs -text
+checkpoints/bc_10k/*.pt filter=lfs diff=lfs merge=lfs -text
+dataset/train_10k/data/**/*.parquet filter=lfs diff=lfs merge=lfs -text
+dataset/train_10k/videos/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
